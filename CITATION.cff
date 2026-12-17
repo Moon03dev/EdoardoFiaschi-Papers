@@ -1,0 +1,15 @@
+cff-version: 1.2.0
+message: "Se usi questi lavori per studio o ricerca, citali così. If you use these works for study or research, please cite them as below."
+title: "KAIZER papers"
+type: report
+authors:
+  - family-names: Fiaschi
+    given-names: Edoardo
+    affiliation: "Università di Pisa"
+date-released: 2026-12-17
+license-url: "LICENSE"
+keywords:
+  - attention
+  - semantic segmentation
+  - underwater segmentation
+  - computer vision
